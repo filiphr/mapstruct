@@ -1,4 +1,5 @@
 name: Release
+run-name: Release ${{ inputs.version }}
 
 on:
   workflow_dispatch:
@@ -102,7 +103,7 @@ jobs:
 
       - name: Reset NEXT_RELEASE_CHANGELOG.md
         run: |
-          echo -e "### Features\n\n### Enhancements\n\n### Bugs\n\n### Documentation\n\n### Build\n" > NEXT_RELEASE_CHANGELOG.md
+          echo -e "### Features\n\n### Enhancements\n\n### Bugs\n\n### Documentation\n\n### Build\n\n### Behaviour Change\n" > NEXT_RELEASE_CHANGELOG.md
 
       - name: Set next version
         env:
